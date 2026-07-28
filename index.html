@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css"/>
+
+    <title>shopping cart</title>
+    
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">catalog</a></li>
+                <li><a href="log.html">login</a></li>
+                <li><a href="registraction.html">register</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="catalog">
+            <!--products will be dyanamically generated here-->
+
+        </section>
+        <aside class="carts">
+            <h2>
+                shopping cart
+            </h2>
+            <div class="cart-items">
+                <!--cart items will be displayed here-->
+            </div>
+            <p>total:$<span id="totalAmount">0.00</span></p>
+            <button onclick="checkout()">checkout</button>
+        </aside>
+    </main>
+    <script src="script.js"></script>
+    
+</body>
+</html>
